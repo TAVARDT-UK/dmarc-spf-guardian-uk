@@ -104,4 +104,4 @@ Run the GitHub Action with `strict: "true"` on scheduled or deployment workflows
 
 Distributed under the MIT Licence. See [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. All rights reserved.
